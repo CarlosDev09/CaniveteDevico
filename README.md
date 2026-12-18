@@ -9,6 +9,7 @@ App desktop (Python + Tkinter) para desenvolvedores gerarem dados de teste:senha
 • CPF e CNPJ válidos para testes
 • Gerador de dados pessoais(pessoa física)
 • Gerador de cores/paleta de cores
+• Muitos outros geradores
 • Copiar com 1 clique
 • Alternar entre tema Claro e Escuro
 ```
