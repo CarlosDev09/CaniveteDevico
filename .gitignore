@@ -1,0 +1,10 @@
+
+**Arquivo 2: `.gitignore`**
+
+```gitignore
+__pycache__/
+*.pyc
+.venv/
+build/
+dist/
+*.spec
