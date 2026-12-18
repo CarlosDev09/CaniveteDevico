@@ -20,6 +20,9 @@ git clone https://github.com/CarlosDev09/CaniveteDevico.git
 cd CaniveteDevico
 python main.py
 ```
+*Download:*
+
+[Versão mais recente!](https://github.com/CarlosDev09/CaniveteDevico/releases/tag/v1.0)
 
 *Aviso!*
 
