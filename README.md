@@ -20,7 +20,7 @@ python main.py
 ```
 *Download:*
 
-[Versão mais recente!](https://github.com/CarlosDev09/CaniveteDevico/releases/tag/v1.0)
+[Versão mais recente!](https://github.com/CarlosDev09/CaniveteDevico/releases/tag/v1.1)
 
 *Aviso!*
 
