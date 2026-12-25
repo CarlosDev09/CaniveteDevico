@@ -20,7 +20,7 @@ não pertencem a pessoas ou empresas reais; os cartões passam na
 validação de Luhn, mas não correspondem a contas reais.
 
 Só usa bibliotecas padrão — não precisa instalar nada.
-Como executar: python main.py'
+Como executar: python dev_toolkit.py
 """
 
 import base64
@@ -1518,6 +1518,11 @@ class DevToolkitApp(tk.Tk):
         self._rodape.pack(side="bottom", fill="x", pady=3)
 
         self._tema_escuro = True
+
+        # Repinta a interface já com o tema escuro. Sem isso, as
+        # checkboxes nascem com o indicador na cor padrão do sistema
+        # (clara) e parecem desmarcadas até a primeira troca de tema.
+        repintar(self)
 
     # ---------------- alternância de tema ----------------
 
